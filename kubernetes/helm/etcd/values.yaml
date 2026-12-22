@@ -24,6 +24,11 @@ metrics:
     enabled: false
     namespace: prometheus
 
+# evict one member at a time to keep quorum
+pdb:
+  minAvailable: ""
+  maxUnavailable: 1
+
 persistence:
   size: 20Gi
 
